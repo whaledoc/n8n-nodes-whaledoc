@@ -1,0 +1,13 @@
+{
+	"node": "n8n-nodes-whaledoc.whaleDoc",
+	"nodeVersion": "1.0",
+	"codexVersion": "1.0",
+	"categories": ["Productivity", "Utility"],
+	"alias": ["PDF", "DOCX", "Word", "ODT", "Template", "Contract", "Invoice", "Document"],
+	"resources": {
+		"credentialDocumentation": [
+			{ "url": "https://docs.whaledoc.io/integrations/n8n/#connect-whaledoc" }
+		],
+		"primaryDocumentation": [{ "url": "https://docs.whaledoc.io/integrations/n8n/" }]
+	}
+}
