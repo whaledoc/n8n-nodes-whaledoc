@@ -1,0 +1,62 @@
+{
+	"name": "n8n-nodes-whaledoc",
+	"version": "0.1.0",
+	"description": "Generate documents from your WhaleDoc templates in n8n, and start workflows when documents are ready",
+	"license": "MIT",
+	"homepage": "https://docs.whaledoc.io/integrations/n8n/",
+	"keywords": [
+		"n8n-community-node-package",
+		"whaledoc",
+		"documents",
+		"pdf",
+		"docx",
+		"templates"
+	],
+	"author": {
+		"name": "WhaleDoc",
+		"email": "support@whaledoc.io"
+	},
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/whaledoc/n8n-nodes-whaledoc.git"
+	},
+	"bugs": {
+		"url": "https://github.com/whaledoc/n8n-nodes-whaledoc/issues"
+	},
+	"scripts": {
+		"build": "n8n-node build",
+		"build:watch": "tsc --watch",
+		"dev": "n8n-node dev",
+		"format": "prettier --write \"{credentials,nodes,tests}/**/*.{ts,json}\"",
+		"lint": "n8n-node lint",
+		"lint:fix": "n8n-node lint --fix",
+		"release": "n8n-node release",
+		"test": "vitest run",
+		"prepublishOnly": "n8n-node prerelease"
+	},
+	"files": [
+		"dist"
+	],
+	"n8n": {
+		"n8nNodesApiVersion": 1,
+		"strict": true,
+		"credentials": [
+			"dist/credentials/WhaleDocApi.credentials.js"
+		],
+		"nodes": [
+			"dist/nodes/WhaleDoc/WhaleDoc.node.js",
+			"dist/nodes/WhaleDocTrigger/WhaleDocTrigger.node.js"
+		]
+	},
+	"devDependencies": {
+		"@n8n/node-cli": "1.5.5",
+		"eslint": "9.39.4",
+		"prettier": "3.8.3",
+		"release-it": "21.2.0",
+		"typescript": "5.9.3",
+		"vitest": "^4.0.0"
+	},
+	"peerDependencies": {
+		"n8n-workflow": "*"
+	}
+}
