@@ -27,6 +27,10 @@ const TRIES = 2;
 
 const FILE_TYPES: Record<string, string> = {
 	PDF: 'application/pdf',
+	PDF_A_1B: 'application/pdf',
+	PDF_A_2B: 'application/pdf',
+	PDF_A_3B: 'application/pdf',
+	PDF_A_4: 'application/pdf',
 	DOCX: 'application/vnd.openxmlformats-officedocument.wordprocessingml.document',
 	ODT: 'application/vnd.oasis.opendocument.text',
 	HTML: 'text/html',

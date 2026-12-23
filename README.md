@@ -4,7 +4,7 @@ An n8n community node that generates documents from your [WhaleDoc](https://whal
 when documents are ready.
 
 WhaleDoc fills in your template, a DOCX (Microsoft Word) or ODT (OpenDocument Text) file, with your data. You get back a
-PDF, DOCX, ODT or HTML file. You write the template in your word processor, with placeholders such as `{{customer.name}}`.
+PDF, PDF/A, DOCX, ODT or HTML file. You write the template in your word processor, with placeholders such as `{{customer.name}}`.
 
 - [Installation](#installation)
 - [Credentials](#credentials)
@@ -43,7 +43,7 @@ revoke a key in WhaleDoc at any time.
 | ------------------------ | --------------------------------------------------------------------------- |
 | Template                 | The published template to use. Choose it from the list or enter its ID.     |
 | Fields                   | One field for each placeholder in the template.                             |
-| File Format              | PDF, DOCX (Microsoft Word), ODT (OpenDocument Text) or HTML.                |
+| File Format              | PDF, PDF/A, DOCX (Microsoft Word), ODT (OpenDocument Text) or HTML.         |
 | File Name                | Optional. The document's name without the ending.                           |
 | Put Output File in Field | Optional. The binary field that gets the file, `data` unless you change it. |
 

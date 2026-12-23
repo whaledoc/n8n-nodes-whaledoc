@@ -52,6 +52,7 @@ export interface Execution {
 	/** What n8n copies to the retry of an execution. */
 	nodeContext?: Record<string, unknown>;
 	runIndex?: number;
+	outputFormat?: string;
 	signal?: AbortSignal;
 	/** Without it, the answers don't say what time it is at WhaleDoc. */
 	hasClock?: boolean;
@@ -60,7 +61,7 @@ export interface Execution {
 /** An n8n execution whose requests to WhaleDoc get the given answers, one after the other. */
 export function execution(
 	answers: Answer[],
-	{ id, nodeContext, runIndex, signal, hasClock = true }: Execution = {},
+	{ id, nodeContext, runIndex, signal, outputFormat = 'PDF', hasClock = true }: Execution = {},
 ) {
 	const left = [...answers];
 	const requests: IHttpRequestOptions[] = [];
@@ -83,7 +84,7 @@ export function execution(
 	const fields = { value: { name: 'John Doe' }, schema: [{ id: 'name' }] };
 	const parameters: Record<string, unknown> = {
 		templateId: 'template-1',
-		outputFormat: 'PDF',
+		outputFormat,
 		options: {},
 		fields,
 	};
