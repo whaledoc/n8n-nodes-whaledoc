@@ -51,6 +51,16 @@ describe('generateDocument', () => {
 		});
 	});
 
+	it.each(['PDF_A_1B', 'PDF_A_2B', 'PDF_A_3B', 'PDF_A_4'])(
+		'gives a %s document as a PDF file',
+		async (outputFormat) => {
+			const { item, requests } = await run([made()], { outputFormat });
+
+			expect(requests[0].body).toMatchObject({ outputFormat });
+			expect(item?.binary?.data.mimeType).toBe('application/pdf');
+		},
+	);
+
 	it('downloads the file without the API key', async () => {
 		const { downloads } = await run([made()]);
 

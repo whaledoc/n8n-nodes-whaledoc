@@ -86,9 +86,14 @@ export class WhaleDoc implements INodeType {
 					{ name: 'HTML', value: 'HTML' },
 					{ name: 'ODT (OpenDocument Text)', value: 'ODT' },
 					{ name: 'PDF', value: 'PDF' },
+					{ name: 'PDF/A-1b', value: 'PDF_A_1B' },
+					{ name: 'PDF/A-2b', value: 'PDF_A_2B' },
+					{ name: 'PDF/A-3b', value: 'PDF_A_3B' },
+					{ name: 'PDF/A-4', value: 'PDF_A_4' },
 				],
 				default: 'PDF',
-				description: 'The format of the document',
+				description:
+					'The format of the document. PDF/A is a type of PDF made for long-term archiving.',
 			},
 			{
 				displayName: 'Options',
